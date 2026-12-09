@@ -22,14 +22,13 @@ dependencies:
   fluttertoast: ^9.0.0
   smooth_page_indicator: ^2.0.1
   curved_navigation_bar: ^1.0.6
-  lottie: ^2.7.0
+  lottie: ^3.3.2
   confetti: ^0.8.0
   flutter_rating_bar: ^4.0.1
   provider: ^6.1.5+1
   sembast: ^3.8.6
   path_provider: ^2.1.5
   path: ^1.9.1
-  cool_alert: ^2.0.1
   meta: any
 
 dev_dependencies:

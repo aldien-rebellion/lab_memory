@@ -1,4 +1,3 @@
-import 'package:cool_alert/cool_alert.dart';
 import 'package:flutter/material.dart';
 
 void _unusedMain() {
@@ -60,11 +59,7 @@ class _MyHomePageState extends State<MyHomePage> {
             ),
             ElevatedButton(
               onPressed: () {
-                CoolAlert.show(
-                  context: context,
-                  type: CoolAlertType.success,
-                  text: "Your transaction was successful!",
-                );
+                showDialog(context: context, builder: (_) => const AlertDialog(icon: Icon(Icons.check_circle, color: Colors.green, size: 48), content: Text("Your transaction was successful!")));
               },
               child: Text("SUBMIT"),
             ),
