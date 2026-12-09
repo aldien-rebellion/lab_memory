@@ -10,12 +10,9 @@ import 'labs/lab5na/main.dart' as lab5;
 import 'labs/lab7/main.dart' as lab7;
 import 'labs/lab8/main.dart' as lab8;
 import 'labs/lap9/main.dart' as lab9;
-import 'labs/lap9_copy/main.dart' as lab9copy;
 import 'labs/lab10/main.dart' as lab10;
 import 'labs/lab12/main.dart' as lab12;
-import 'labs/lab12test/main.dart' as lab12test;
 import 'labs/lab14/main.dart' as lab14;
-import 'labs/lab14_example/main.dart' as lab14ex;
 import 'labs/listview/main.dart' as listview;
 import 'labs/testmidterm/main.dart' as midterm;
 
@@ -40,14 +37,10 @@ final labs = <LabEntry>[
   LabEntry('Lab 8', 'sembast + provider', () => lab8.MyApp()),
   LabEntry('Lab 9', 'Firestore temperature (needs Firebase keys)', () => lab9.MyApp(),
       init: () => ensureFirebase('lap9').then((_) {})),
-  LabEntry('Lab 9 (copy)', 'Firestore + list (needs Firebase keys)', () => lab9copy.MyApp(),
-      init: () => ensureFirebase('lap9').then((_) {})),
   LabEntry('Lab 10', 'Firebase auth (needs Firebase keys)', () => lab10.MyApp(),
       init: () => ensureFirebase('lab10').then((_) {})),
   LabEntry('Lab 12', 'exchange rate (needs API key)', () => lab12.MyApp()),
-  LabEntry('Lab 12 test', 'exchange rate (needs API key)', () => lab12test.MyApp()),
   LabEntry('Lab 14', 'login/register REST (needs local server)', () => lab14.MyApp()),
-  LabEntry('Lab 14 example', 'login/register REST (needs local server)', () => lab14ex.MyApp()),
   LabEntry('ListView', 'list practice', () => listview.MyApp()),
   LabEntry('Midterm test', 'midterm exercise', () => midterm.MyApp()),
 ];
